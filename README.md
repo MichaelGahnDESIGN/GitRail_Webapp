@@ -160,3 +160,16 @@ Pull Requests willkommen. Bitte vor Änderungen [AGENTS.md](AGENTS.md) und [das 
 ---
 
 <p align="center"><strong>GitRail · Der Weg von der ersten Abzweigung zum sicheren Merge. 🚂</strong></p>
+
+<!-- MGD-USAGE-SUPPORT:START -->
+> [!CAUTION]
+> **Nutzung auf eigene Gefahr**
+>
+> Die Nutzung dieses Projekts erfolgt auf eigene Verantwortung. Prüfe Funktionen, Anleitungen und Ergebnisse für deinen konkreten Einsatzzweck und sichere betroffene Daten vor Änderungen. Tests und Beispiele können nicht alle Systemumgebungen und Anwendungsfälle abdecken.
+
+> [!TIP]
+> **Support durch Michael Gahn DESIGN**
+>
+> Unterstützung bei Einrichtung, individuellen Anpassungen und Fehleranalyse erhältst du bei [Michael Gahn DESIGN](https://michael-gahn.de/kontakt/) oder per E-Mail an [Anfrage@Michael-Gahn.de](mailto:Anfrage@Michael-Gahn.de). Der Support kann kostenpflichtig sein; Umfang und Kosten werden vorab abgestimmt.
+<!-- MGD-USAGE-SUPPORT:END -->
+
